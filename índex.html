@@ -1,73 +1,155 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<title>7 Dias Para Se Tornar Uma Nova Versão</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style> I am Jeremiah Jacob
-body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; background: #f5f5f5; }
-.container { max-width: 700px; margin: auto; background: #fff; padding: 30px; border-radius: 10px; }
-h1 { color: #111; font-size: 32px; text-align: center; }
-h2 { color: #222; margin-top: 30px; }
-p { font-size: 18px; color: #333; }
-ul li { font-size: 18px; margin-bottom: 8px; }
-.cta {
-    display: block;
-    text-align: center;
-    background: #ff0000;
-    color: #fff;
-    padding: 20px;
-    margin: 30px 0;
-    text-decoration: none;
-    font-size: 24px;
-    border-radius: 10px;
-    font-weight: bold;
-}
-.cta:hover { opacity: 0.85; }
-.price { font-size: 28px; color: #008000; text-align: center; font-weight: bold; }
-</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>7 Dias Para Se Tornar Uma Nova Versão — E-book</title>
+  <meta name="description" content="Ative sua nova versão em 7 dias: disciplina, foco e hábitos práticos. E-book por R$19,99. Receba na hora."/>
+  <style>
+    :root{
+      --accent:#ff3b30; /* vermelho agressivo */
+      --accent-dark:#c32b23;
+      --bg:#0f1113;
+      --card:#0f1417;
+      --muted:#bfc6cc;
+      --white:#ffffff;
+      --maxw:900px;
+      --radius:12px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{margin:0;background:linear-gradient(180deg,#0b0c0d 0%, #0f1315 100%);color:var(--white);-webkit-font-smoothing:antialiased;line-height:1.5}
+    .wrap{max-width:var(--maxw);margin:30px auto;padding:20px;}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.03), rgba(255,255,255,0.01));padding:28px;border-radius:var(--radius);box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+    .hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+    .left{flex:1;min-width:260px}
+    h1{margin:0 0 8px;font-size:28px;line-height:1.05}
+    .lead{color:var(--muted);margin:0 0 16px}
+    .price{display:inline-block;background:rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;font-weight:700;margin-right:10px}
+    .cta{display:inline-block;padding:14px 18px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:800;box-shadow:0 8px 20px rgba(255,59,48,0.18)}
+    .cta:active{background:var(--accent-dark)}
+    .right{width:260px;min-width:200px;text-align:center}
+    .card-cover{background:linear-gradient(180deg,#111317,#0b0d0e);padding:18px;border-radius:8px}
+    .cover-title{font-weight:800;font-size:16px;margin:0 0 6px}
+    .cover-sub{font-size:13px;color:var(--muted);margin:0 0 12px}
+    .benef{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
+    .benef-item{background:rgba(255,255,255,0.02);padding:12px;border-radius:8px;font-weight:600}
+    .section{margin-top:22px}
+    .section h3{margin:0 0 8px;font-size:18px}
+    ul.simple{margin:6px 0 0;padding-left:18px;color:var(--muted)}
+    .features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .feature{background:rgba(255,255,255,0.02);padding:12px;border-radius:8px}
+    .testimonials{margin-top:18px}
+    .testimonial{background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:8px;margin-bottom:10px;color:var(--muted)}
+    .faq p{color:var(--muted)}
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+    @media(max-width:720px){
+      .hero{flex-direction:column}
+      .benef{grid-template-columns:1fr}
+      .features{grid-template-columns:1fr}
+      .right{width:100%}
+    }
+  </style>
 </head>
-
 <body>
-<div class="container">
+  <div class="wrap">
+    <div class="card">
+      <div class="hero">
+        <div class="left">
+          <h1>Ative sua nova versão em 7 dias</h1>
+          <p class="lead">Disciplina, foco e hábitos práticos — mesmo que você seja procrastinador. Resultado rápido e aplicável já no primeiro dia.</p>
 
-<h1>7 Dias Para Se Tornar Uma Nova Versão</h1>
-<p style="text-align:center; font-size:20px;">O método rápido para destravar sua mente, criar disciplina e evoluir de verdade.</p>
+          <div style="margin-bottom:14px;">
+            <span class="price">R$ 19,99</span>
+            <a class="cta" href="#comprar" onclick="location.href='#checkout'">QUERO MINHA NOVA VERSÃO AGORA</a>
+          </div>
 
-<h2>🔥 O que você vai conquistar em 7 dias</h2>
-<p>✔ Foco real<br>
-✔ Disciplina sem sofrimento<br>
-✔ Rotina leve e organizada<br>
-✔ Controle emocional<br>
-✔ Zero procrastinação<br>
-✔ Evolução diária</p>
+          <div class="section">
+            <h3>O que você vai conquistar</h3>
+            <div class="benef">
+              <div class="benef-item">Disciplina real, não motivação temporária</div>
+              <div class="benef-item">Foco no que gera resultado</div>
+              <div class="benef-item">Rotina prática em apenas 15 minutos/dia</div>
+              <div class="benef-item">Plano de 7 dias com checklists</div>
+            </div>
+          </div>
 
-<h2>📘 O que tem dentro do e-book</h2>
-<ul>
-<li>Dia 1 — Quebrando o ciclo da procrastinação</li>
-<li>Dia 2 — Hábitos simples que funcionam</li>
-<li>Dia 3 — Construindo rotina inteligente</li>
-<li>Dia 4 — O mapa da disciplina</li>
-<li>Dia 5 — O método dos 15 minutos</li>
-<li>Dia 6 — Como evitar recaídas</li>
-<li>Dia 7 — Ativando sua nova versão</li>
-</ul>
+          <div class="section">
+            <h3>O que tem dentro do e-book</h3>
+            <div class="features">
+              <div class="feature">
+                <strong>Dia 1 —</strong> Quebrar a procrastinação (Técnica dos 2 minutos)
+              </div>
+              <div class="feature">
+                <strong>Dia 2 —</strong> Hábitos que realmente funcionam
+              </div>
+              <div class="feature">
+                <strong>Dia 3 —</strong> Rotina de 15 minutos
+              </div>
+              <div class="feature">
+                <strong>Dia 4 a 7 —</strong> Matriz da Disciplina + Método de 15 minutos + Evitar recaídas + Checklist final
+              </div>
+            </div>
+          </div>
 
-<h2>💸 Oferta por tempo limitado</h2>
-<p class="price">De R$ 59,90 por apenas R$ 19,99</p>
+          <div class="section testimonials">
+            <h3>Prova social</h3>
+            <!-- Troque pelos prints ou depoimentos reais -->
+            <div class="testimonial">“Comecei a aplicar e já tive mais foco no segundo dia.” — João S.</div>
+            <div class="testimonial">“Pequenas rotinas, grandes resultados. Recomendo!” — Maria P.</div>
+          </div>
 
-<a class="cta" href="https://pay.kiwify.com.br/eLCiOak" target="_blank">
-👉 QUERO MINHA NOVA VERSÃO AGORA
-</a>
+          <div class="section faq">
+            <h3>Perguntas frequentes</h3>
+            <p><strong>Quando recebo o e-book?</strong><br>Imediatamente após o pagamento — link por e-mail.</p>
+            <p><strong>Funciona para qualquer idade?</strong><br>Sim. Método simples e direto.</p>
+            <p><strong>Preciso de muito tempo?</strong><br>Não — 15 minutos por dia já bastam.</p>
+          </div>
 
-<h2>🔒 Garantia incondicional</h2>
-<p>Você tem 7 dias para testar. Se não gostar, devolvemos seu dinheiro sem perguntas.</p>
+          <div class="section" style="margin-top:18px;">
+            <a class="cta" href="#comprar" onclick="location.href='#checkout'">SIM, QUERO MINHA NOVA VERSÃO — R$ 19,99</a>
+            <p style="margin-top:8px;color:var(--muted)">Garantia de 7 dias — risco zero.</p>
+          </div>
 
-<h2>❓ Perguntas Frequentes (FAQ)</h2>
-<p><b>Recebo na hora?</b> — Sim, chega no seu e-mail imediatamente.</p>
-<p><b>Funciona mesmo?</b> — Sim, o método é prático e direto.</p>
-<p><b>Posso ler pelo celular?</b> — Sim, totalmente compatível.</p>
+        </div>
 
-</div>
+        <div class="right">
+          <div class="card-cover">
+            <div style="height:170px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:12px">
+              <h2 class="cover-title">7 Dias Para Se Tornar Uma Nova Versão</h2>
+              <p class="cover-sub">E-book prático — Plano de ação diário</p>
+              <div style="background:var(--accent);padding:10px;border-radius:8px;font-weight:800;color:#fff">R$ 19,99</div>
+            </div>
+          </div>
+
+          <div style="margin-top:14px;text-align:left">
+            <h3 style="margin-bottom:8px">Bônus de lançamento</h3>
+            <ul class="simple">
+              <li>Checklist em PDF pronto para imprimir</li>
+              <li>Guia rápido de 1 página “Método 15 minutos”</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Placeholder de checkout: substitua pelo link real -->
+    <div id="checkout" style="margin-top:18px;text-align:center">
+      <form action="https://pay.kiwify.com.br/eLCiOak" method="get" target="_blank" style="display:inline-block">
+        <input type="hidden" name="produto" value="7DiasNovaVersao">
+        <button type="submit" style="background:var(--accent);color:#fff;border:0;padding:14px 20px;border-radius:10px;font-weight:800;cursor:pointer;margin-top:6px">IR PARA O PAGAMENTO — R$ 19,99</button>
+      </form>
+      <p style="color:var(--muted);margin-top:10px">Ao pagar, você receberá o e-book por e-mail. Link de entrega imediato.</p>
+    </div>
+
+    <footer>
+      © <span id="ano"></span> 7 Dias Para Se Tornar Uma Nova Versão — Todos os direitos reservados.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('ano').innerText = new Date().getFullYear();
+  </script>
+
 </body>
 </html>
